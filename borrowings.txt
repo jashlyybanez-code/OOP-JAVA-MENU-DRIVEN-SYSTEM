@@ -1,0 +1,1 @@
+bookId,bookTitle,borrowerId,borrowerName,borrowerType,borrowDate,dueDate,returnDate,daysLate,fine
